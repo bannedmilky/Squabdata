@@ -1,0 +1,1999 @@
+SiteID,Unit,Area,Type,Floor,ReservedBy,Bill28DayTotal,,Branch,Protect_Min,Protect_28day,28 All Inc Rate,Weekly All Inc Vat
+36617,2D04,100,100 Sq/Ft - First Floor,1,,210,,Evesham,"15,000.00",28.93,238.93,59.73
+36617,3W09,100,100 Sq/Ft- Second Floor,2,,194.98,,Evesham,"15,000.00",28.93,223.91,55.98
+36617,2Y15,15,15 Sq/Ft - First Floor,1,"Ganderton, Jennifer V",60.53,,Evesham,"5,000.00",13.29,73.82,18.46
+36617,2A06,150,150 Sq/Ft - First Floor,1,,284.98,,Evesham,"21,000.00",35.10,320.08,80.02
+36617,1B03,150,150 Sq/Ft - Ground Floor,0,,300,,Evesham,"21,000.00",35.10,335.10,83.78
+36617,1H03,150,150 Sq/Ft - Ground Floor,0,"Duce, Michael",300,,Evesham,"21,000.00",35.10,335.10,83.78
+36617,DUC02,160,160 Sq/Ft - Container,0,,194.98,,Evesham,"21,000.00",35.10,230.08,57.52
+36617,DUC09,160,160 Sq/Ft - Container,0,,194.98,,Evesham,"21,000.00",35.10,230.08,57.52
+36617,DUC10,160,160 Sq/Ft - Container,0,,194.98,,Evesham,"21,000.00",35.10,230.08,57.52
+36617,DUC17,160,160 Sq/Ft - Container,0,,194.98,,Evesham,"21,000.00",35.10,230.08,57.52
+36617,DUC19,160,160 Sq/Ft - Container,0,,194.98,,Evesham,"21,000.00",35.10,230.08,57.52
+36617,DUC34,160,160 Sq/Ft - Container,0,,180,,Evesham,"21,000.00",35.10,215.10,53.78
+36617,DUC37,160,160 Sq/Ft - Container,0,,180,,Evesham,"21,000.00",35.10,215.10,53.78
+36617,DUC42,160,160 Sq/Ft - Container,0,,194.98,,Evesham,"21,000.00",35.10,230.08,57.52
+36617,DUC47,160,160 Sq/Ft - Container,0,,194.98,,Evesham,"21,000.00",35.10,230.08,57.52
+36617,1Z09,175,175 Sq/Ft - Ground Floor,0,,349.97,,Evesham,"21,000.00",35.10,385.07,96.27
+36617,2I02,180,180 Sq/Ft - First Floor,1,"Williams, Adrian",349.97,,Evesham,"21,000.00",35.10,385.07,96.27
+36617,2D07,20,20 Sq/Ft - First Floor,1,,71.52,,Evesham,"5,000.00",13.29,84.81,21.20
+36617,1C06,20,20 Sq/Ft - Ground Floor,0,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,3F03,20,20 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,2W02,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,2X01,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,2X02,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,2X03,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,2X05,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,2X06,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,2X10,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,2X11,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,2Y08,25,25 Sq/Ft - First Floor,1,,76.99,,Evesham,"5,000.00",13.29,90.28,22.57
+36617,1H01,25,25 Sq/Ft - Ground Floor,0,,82.51,,Evesham,"5,000.00",13.29,95.80,23.95
+36617,1V01,25,25 Sq/Ft - Ground Floor,0,,82.51,,Evesham,"5,000.00",13.29,95.80,23.95
+36617,1X03,25,25 Sq/Ft - Ground Floor,0,,82.51,,Evesham,"5,000.00",13.29,95.80,23.95
+36617,1Z08,25,25 Sq/Ft - Ground Floor,0,,82.51,,Evesham,"5,000.00",13.29,95.80,23.95
+36617,3B01,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3B16,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3C16,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3F38,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3G12,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3J02,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3J04,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3J05,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3J07,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3K01,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3K08,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3K10,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3K11,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3K12,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3K13,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3L01,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3L03,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3L04,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3L09,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3L10,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3L11,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3L13,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3M01,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3M010,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3M02,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3M03,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3M11,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3M12,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3M13,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3W08,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3X01,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3Y01,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3Y02,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3Y03,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3Y05,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,3Y06,25,25 Sq/Ft - Second Floor,2,,66,,Evesham,"5,000.00",13.29,79.29,19.82
+36617,1X08,30,30 Sq/Ft Ground Floor,0,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3N12,30,30 Sq/Ft Second Floor,2,,87.98,,Evesham,"7,000.00",19.50,107.48,26.87
+36617,3N14,30,30 Sq/Ft Second Floor,2,,87.98,,Evesham,"7,000.00",19.50,107.48,26.87
+36617,3N15,30,30 Sq/Ft Second Floor,2,,87.98,,Evesham,"7,000.00",19.50,107.48,26.87
+36617,2Y05,35,35 Sq/Ft - First Floor,1,,110.02,,Evesham,"7,000.00",19.50,129.52,32.38
+36617,1Y03,35,35 Sq/Ft - Ground Floor,0,,121.01,,Evesham,"7,000.00",19.50,140.51,35.13
+36617,1Y05,35,35 Sq/Ft - Ground Floor,0,,121.01,,Evesham,"7,000.00",19.50,140.51,35.13
+36617,1Y06,35,35 Sq/Ft - Ground Floor,0,,121.01,,Evesham,"7,000.00",19.50,140.51,35.13
+36617,1Y12,35,35 Sq/Ft - Ground Floor,0,,121.01,,Evesham,"7,000.00",19.50,140.51,35.13
+36617,1Y13,35,35 Sq/Ft - Ground Floor,0,,121.01,,Evesham,"7,000.00",19.50,140.51,35.13
+36617,3B09,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3I13,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3N02,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3N07,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3N08,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3N10,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3N11,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3Y07,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3Y09,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3C07,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3C14,35,35 Sq/Ft - Second Floor,2,,99.02,,Evesham,"7,000.00",19.50,118.52,29.63
+36617,3F07,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F10,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F12,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F14,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F15,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F16,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F17,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F18,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F19,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F21,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,3F22,4.5,4.5 Sq/Ft - Second Floor,2,,33.02,,Evesham,"5,000.00",13.29,46.31,11.58
+36617,2Z10,45,45 Sq/Ft First Floor,1,,132,,Evesham,"7,000.00",19.50,151.50,37.88
+36617,2B03,50,50 Sq/Ft - First Floor,1,,137.52,,Evesham,"7,000.00",19.50,157.02,39.26
+36617,2B05,50,50 Sq/Ft - First Floor,1,,137.52,,Evesham,"7,000.00",19.50,157.02,39.26
+36617,2X09,50,50 Sq/Ft - First Floor,1,,137.52,,Evesham,"7,000.00",19.50,157.02,39.26
+36617,1V02,50,50 Sq/Ft - Ground Floor,0,,153.98,,Evesham,"7,000.00",19.50,173.48,43.37
+36617,1Y02,50,50 Sq/Ft - Ground Floor,0,,153.98,,Evesham,"7,000.00",19.50,173.48,43.37
+36617,3A11,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3A12,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3D04,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3D05,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3I03,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3I10,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3J10,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3J12,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3K04,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3K06,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3L05,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3L07,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3M04,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3M08,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3Z07,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3Z08,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3Z20,50,50 Sq/Ft - Second Floor,2,,126.48,,Evesham,"7,000.00",19.50,145.98,36.50
+36617,3W16,60,60 Sq/Ft - Second Floor,2,,153.98,,Evesham,"11,000.00",21.21,175.19,43.80
+36617,3A15,65,65 Sq/Ft - Second Floor,2,,159.5,,Evesham,"11,000.00",21.21,180.71,45.18
+36617,2A05,75,75 Sq/Ft - First Floor,1,"Mann, Adrian C",172.51,,Evesham,"11,000.00",21.21,193.72,48.43
+36617,2G05,75,75 Sq/Ft - First Floor,1,,172.51,,Evesham,"11,000.00",21.21,193.72,48.43
+36617,2Z07,75,75 Sq/Ft - First Floor,1,,172.51,,Evesham,"11,000.00",21.21,193.72,48.43
+36617,1A05,75,75 Sq/Ft - Ground Floor,0,,172.51,,Evesham,"11,000.00",21.21,193.72,48.43
+36617,1A06,75,75 Sq/Ft - Ground Floor,0,,172.51,,Evesham,"11,000.00",21.21,193.72,48.43
+36617,3E06,75,75 Sq/Ft - Second Floor,2,,165.02,,Evesham,"11,000.00",21.21,186.23,46.56
+36617,3W13,80,80 Sq/Ft - Second Floor,2,,159.98,,Evesham,"11,000.00",21.21,181.19,45.30
+36617,3Z13,80,80 Sq/Ft - Second Floor,2,,159.98,,Evesham,"11,000.00",21.21,181.19,45.30
+36617,3F01,90,90 Sq/Ft - Second Floor,2,,180,,Evesham,"11,000.00",21.21,201.21,50.30
+36617,2I01,90,90 Sq/Ft First Floor,1,,194.98,,Evesham,"11,000.00",21.21,216.19,54.05
+36617,CAR25,0,Parking,1,,0,,Evesham,"5,000.00",13.29,13.29,3.32
+36617,SHED4,0,Shredding,0,,0,,Evesham,"5,000.00",13.29,13.29,3.32
+41234,2D01,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2D05,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2D06,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2D07,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2D09,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2F08,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2N01,100,100 ft² - First Floor,1,"Smith, Andrew N",225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2N02,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2N03,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2N07,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,2N08,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2C01,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2C02,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2C04,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2C06,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2D09,100,100 ft² - First Floor,1,"Harris, Marion",225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2E02,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2E03,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2E05,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2E06,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2Z03,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,A2Z04,100,100 ft² - First Floor,1,,225.52,,Leamington Spa.,"15,000.00",28.93,254.45,63.61
+41234,1B02,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1B06,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1C02,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1C03,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1C06,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1F06,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1F07,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1K06,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1K07,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1K08,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,1M07,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,A1F01,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,A1F02,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,A1F09,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,A1F11,100,100 ft² - Ground Floor,0,,240,,Leamington Spa.,"15,000.00",28.93,268.93,67.23
+41234,3E05,100,100 ft² - Second Floor,2,"Hudson, Lauren",215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3E07,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3E10,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3F08,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3F09,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3F11,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3F12,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3F14,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3F16,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3Y03,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,3Y05,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3C10,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3C11,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3C12,100,100 ft² - Second Floor,2,,342.48,,Leamington Spa.,"15,000.00",28.93,371.41,92.85
+41234,A3C13,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3D03,100,100 ft² - Second Floor,2,"Malin, Paul",215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3D04,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3D05,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3D06,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3D09,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3E02,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3E04,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3E08,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,A3E09,100,100 ft² - Second Floor,2,,215,,Leamington Spa.,"15,000.00",28.93,243.93,60.98
+41234,2W08,110,110 ft² - First Floor,1,,237.48,,Leamington Spa.,"15,000.00",28.93,266.41,66.60
+41234,1Z03,110,110 ft² - Ground Floor,0,,245,,Leamington Spa.,"15,000.00",28.93,273.93,68.48
+41234,1A05,120,120 ft² - Ground Floor,0,,250,,Leamington Spa.,"15,000.00",28.93,278.93,69.73
+41234,1A08,120,120 ft² - Ground Floor,0,,250,,Leamington Spa.,"15,000.00",28.93,278.93,69.73
+41234,1N02,120,120 ft² - Ground Floor,0,,250,,Leamington Spa.,"15,000.00",28.93,278.93,69.73
+41234,1N04,120,120 ft² - Ground Floor,0,,250,,Leamington Spa.,"15,000.00",28.93,278.93,69.73
+41234,A1C06,120,120 ft² - Ground Floor,0,,250,,Leamington Spa.,"15,000.00",28.93,278.93,69.73
+41234,A3B09,120,120 ft² - Second Floor,2,,235,,Leamington Spa.,"15,000.00",28.93,263.93,65.98
+41234,3E11,125,125 ft² - Second Floor,2,,260,,Leamington Spa.,"15,000.00",28.93,288.93,72.23
+41234,A2G05,140,140 ft² - 1st Floor,1,,280,,Leamington Spa.,"21,000.00",35.10,315.10,78.78
+41234,2H20,15,15 ft² - First Floor,1,,70,,Leamington Spa.,"5,000.00",13.29,83.29,20.82
+41234,2J26,15,15 ft² - First Floor,1,,70,,Leamington Spa.,"5,000.00",13.29,83.29,20.82
+41234,2Y10,15,15 ft² - First Floor,1,,70,,Leamington Spa.,"5,000.00",13.29,83.29,20.82
+41234,A2X01,15,15 ft² - First Floor,1,,70,,Leamington Spa.,"5,000.00",13.29,83.29,20.82
+41234,A3C16,15,15 ft² - Second Floor,2,,62.52,,Leamington Spa.,"5,000.00",13.29,75.81,18.95
+41234,A3W04,15,15 ft² - Second Floor,2,,62.52,,Leamington Spa.,"5,000.00",13.29,75.81,18.95
+41234,1E04,150,150 ft² - Ground Floor,0,,300,,Leamington Spa.,"21,000.00",35.10,335.10,83.78
+41234,1E08,150,150 ft² - Ground Floor,0,"Wells, Francesca",300,,Leamington Spa.,"21,000.00",35.10,335.10,83.78
+41234,1H01,150,150 ft² - Ground Floor,0,,300,,Leamington Spa.,"21,000.00",35.10,335.10,83.78
+41234,A1D02,150,150 ft² - Ground Floor,0,,300,,Leamington Spa.,"21,000.00",35.10,335.10,83.78
+41234,A1D04,150,150 ft² - Ground Floor,0,,300,,Leamington Spa.,"21,000.00",35.10,335.10,83.78
+41234,A1E03,150,150 ft² - Ground Floor,0,,300,,Leamington Spa.,"21,000.00",35.10,335.10,83.78
+41234,A1E05,150,150 ft² - Ground Floor,0,,300,,Leamington Spa.,"21,000.00",35.10,335.10,83.78
+41234,A1E06,150,150 ft² - Ground Floor,0,,300,,Leamington Spa.,"21,000.00",35.10,335.10,83.78
+41234,3A04,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3A05,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3A10,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3A12,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3D04,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3D07,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3D08,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3D09,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3D10,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3D11,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3D12,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3E06,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3E08,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3E09,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3F02,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,3F10,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,A3G04,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,A3G06,150,150 ft² - Second Floor,2,,275,,Leamington Spa.,"21,000.00",35.10,310.10,77.53
+41234,2A09,20,20 ft² - First Floor,1,,74.52,,Leamington Spa.,"5,000.00",13.29,87.81,21.95
+41234,A2C08,200,200 ft² - First Floor,1,,355,,Leamington Spa.,"25,000.00",41.79,396.79,99.20
+41234,A2D10,200,200 ft² - First Floor,1,,355,,Leamington Spa.,"25,000.00",41.79,396.79,99.20
+41234,A2E08,200,200 ft² - First Floor,1,,355,,Leamington Spa.,"25,000.00",41.79,396.79,99.20
+41234,1J10,200,200 ft² - Ground Floor,0,,370,,Leamington Spa.,"25,000.00",41.79,411.79,102.95
+41234,A1A09,200,200 ft² - Ground Floor,0,,370,,Leamington Spa.,"25,000.00",41.79,411.79,102.95
+41234,1M03,200,200 ft² - Ground Floor,0,"Lacey, Paul",370,,Leamington Spa.,"25,000.00",41.79,411.79,102.95
+41234,1M08,200,200 ft² - Ground Floor,0,,370,,Leamington Spa.,"25,000.00",41.79,411.79,102.95
+41234,A3D10,200,200 ft² - Second Floor,2,,342.48,,Leamington Spa.,"25,000.00",41.79,384.27,96.07
+41234,A3E10,200,200 ft² - Second Floor,2,,342.48,,Leamington Spa.,"25,000.00",41.79,384.27,96.07
+41234,2H08,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,2J01,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,2J03,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,2J13,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,2J14,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,2X03,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A02,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A04,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A06,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A07,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A08,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A10,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A11,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A12,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A14,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A18,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A19,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A20,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A21,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A22,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A24,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A26,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A27,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2A28,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V02,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V03,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V05,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V06,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V07,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V08,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V09,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V10,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V11,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2V12,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2X05,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2X07,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,A2X08,25,25 ft² - First Floor,1,,90.52,,Leamington Spa.,"5,000.00",13.29,103.81,25.95
+41234,1Y10,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,1Y12,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,A1Y06,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,1X03,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,1X04,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,1X07,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,1X12,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,1Y02,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,1Y06,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,1Y07,25,25 ft² - Ground Floor,0,,132.52,,Leamington Spa.,"5,000.00",13.29,145.81,36.45
+41234,1W10,25,25 ft² - Ground Floor,0,,100,,Leamington Spa.,"5,000.00",13.29,113.29,28.32
+41234,3C12,25,25 ft² - Second Floor,2,,82.52,,Leamington Spa.,"5,000.00",13.29,95.81,23.95
+41234,3G02,25,25 ft² - Second Floor,2,,82.52,,Leamington Spa.,"5,000.00",13.29,95.81,23.95
+41234,A3A05,25,25 ft² - Second Floor,2,,82.52,,Leamington Spa.,"5,000.00",13.29,95.81,23.95
+41234,A3A10,25,25 ft² - Second Floor,2,,82.52,,Leamington Spa.,"5,000.00",13.29,95.81,23.95
+41234,A3A13,25,25 ft² - Second Floor,2,,82.52,,Leamington Spa.,"5,000.00",13.29,95.81,23.95
+41234,A3A24,25,25 ft² - Second Floor,2,,82.52,,Leamington Spa.,"5,000.00",13.29,95.81,23.95
+41234,A3A25,25,25 ft² - Second Floor,2,,82.52,,Leamington Spa.,"5,000.00",13.29,95.81,23.95
+41234,S106,280,280 ft² - Ground Floor,0,,530,,Leamington Spa.,"30,000.00",50.14,580.14,145.04
+41234,2U04,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,2U09,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,2V15,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,2Y03,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,A2C12,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,A2F12,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,A2F13,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,A2G10,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,A2H12,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,A2Y01,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,A2Y02,30,30 ft² - First Floor,1,,105,,Leamington Spa.,"7,000.00",19.50,124.50,31.13
+41234,A1X04,30,30 ft² - Ground Floor,0,,115.52,,Leamington Spa.,"7,000.00",19.50,135.02,33.76
+41234,3G03,30,30 ft² - Second Floor,2,,100,,Leamington Spa.,"7,000.00",19.50,119.50,29.88
+41234,3G04,30,30 ft² - Second Floor,2,,100,,Leamington Spa.,"7,000.00",19.50,119.50,29.88
+41234,3X01,30,30 ft² - Second Floor,2,,100,,Leamington Spa.,"7,000.00",19.50,119.50,29.88
+41234,S102,315,315 ft² - Ground Floor,1,,540,,Leamington Spa.,"35,000.00",58.50,598.50,149.63
+41234,S310,330.48,330 ft² - Premium Ground Floor,0,,565,,Leamington Spa.,"40,000.00",66.86,631.86,157.97
+41234,S107,340,340 ft² - Ground Floor,0,"Kane, Matt",575,,Leamington Spa.,"40,000.00",66.86,641.86,160.47
+41234,2A11,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,2P18,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,2U01,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,2U06,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,2U07,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,2V04,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2H05,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2H10,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2H11,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2H14,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2H15,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2H16,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2H18,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2H19,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,A2V13,35,35 ft² - First Floor,1,,125,,Leamington Spa.,"7,000.00",19.50,144.50,36.13
+41234,1Y04,35,35 ft² - Ground Floor,0,,132.52,,Leamington Spa.,"7,000.00",19.50,152.02,38.01
+41234,A1Y08,35,35 ft² - Ground Floor,0,,132.52,,Leamington Spa.,"7,000.00",19.50,152.02,38.01
+41234,A1Y09,35,35 ft² - Ground Floor,0,,132.52,,Leamington Spa.,"7,000.00",19.50,152.02,38.01
+41234,3F24,35,35 ft² - Second Floor,2,,115.52,,Leamington Spa.,"7,000.00",19.50,135.02,33.76
+41234,A3H06,35,35 ft² - Second Floor,2,,115.52,,Leamington Spa.,"7,000.00",19.50,135.02,33.76
+41234,A3H09,35,35 ft² - Second Floor,2,,115.52,,Leamington Spa.,"7,000.00",19.50,135.02,33.76
+41234,A3H12,35,35 ft² - Second Floor,2,,115.52,,Leamington Spa.,"7,000.00",19.50,135.02,33.76
+41234,A3H13,35,35 ft² - Second Floor,2,,115.52,,Leamington Spa.,"7,000.00",19.50,135.02,33.76
+41234,A3H10,35,35 ft² - Second Floor,2,,115.52,,Leamington Spa.,"7,000.00",19.50,135.02,33.76
+41234,A1W01,4.6,4.5 ft² - Ground Floor,0,,40,,Leamington Spa.,"5,000.00",13.29,53.29,13.32
+41234,A1W02,4.6,4.5 ft² - Ground Floor,0,,40,,Leamington Spa.,"5,000.00",13.29,53.29,13.32
+41234,A1W04,4.6,4.5 ft² - Ground Floor,0,,40,,Leamington Spa.,"5,000.00",13.29,53.29,13.32
+41234,A1W07,4.6,4.5 ft² - Ground Floor,0,,40,,Leamington Spa.,"5,000.00",13.29,53.29,13.32
+41234,A1W08,4.6,4.5 ft² - Ground Floor,0,,40,,Leamington Spa.,"5,000.00",13.29,53.29,13.32
+41234,3Z01,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z06,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z07,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z08,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z10,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z11,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z12,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z13,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z14,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z15,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z16,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z17,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z19,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z23,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z26,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z27,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z29,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z31,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z32,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z33,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,3Z35,4.6,4.5 ft² - Second Floor,2,,35,,Leamington Spa.,"5,000.00",13.29,48.29,12.07
+41234,2V16,40,40 ft² - First Floor,1,,132.52,,Leamington Spa.,"7,000.00",19.50,152.02,38.01
+41234,1W02,40,40 ft² - Ground Floor,0,,138,,Leamington Spa.,"7,000.00",19.50,157.50,39.38
+41234,S108,450,450 ft² - Ground Floor,0,"Hardwick, Dawn",712.52,,Leamington Spa.,"50,000.00",83.57,796.09,199.02
+41234,2B07,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2B12,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2G04,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2G05,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2G12,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2G13,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2M05,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2M13,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2R06,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2R07,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2R09,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2R11,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2R13,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2T07,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2T08,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,2T09,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A2B12,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A2C13,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A2U02,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A2U03,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A2V01,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A2V14,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A2W02,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A2W03,50,50 ft² - First Floor,1,,155,,Leamington Spa.,"7,000.00",19.50,174.50,43.63
+41234,A3D01,50,50 ft² - Second Floor,2,"Malin, Paul",148.52,,Leamington Spa.,"7,000.00",19.50,168.02,42.01
+41234,A2B09,60,60 ft² - First Floor,1,,170,,Leamington Spa.,"11,000.00",21.21,191.21,47.80
+41234,A2B10,60,60 ft² - First Floor,1,,170,,Leamington Spa.,"11,000.00",21.21,191.21,47.80
+41234,A2B11,60,60 ft² - First Floor,1,,170,,Leamington Spa.,"11,000.00",21.21,191.21,47.80
+41234,A2D01,60,60 ft² - First Floor,1,,170,,Leamington Spa.,"11,000.00",21.21,191.21,47.80
+41234,A1X05,60,60 ft² - Ground Floor,0,,180,,Leamington Spa.,"11,000.00",21.21,201.21,50.30
+41234,2W07,70,70 ft² - First Floor,1,,195,,Leamington Spa.,"11,000.00",21.21,216.21,54.05
+41234,A2G01,70,70 ft² - First Floor,1,,195,,Leamington Spa.,"11,000.00",21.21,216.21,54.05
+41234,A2G03,70,70 ft² - First Floor,1,,195,,Leamington Spa.,"11,000.00",21.21,216.21,54.05
+41234,A1F14,70,70 ft² - Ground Floor,0,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2C04,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2C07,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2C08,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2E04,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2E05,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2E07,75,75 ft² - First Floor,1,"Harding, Samantha",203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2F01,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2F04,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2K01,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2K07,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,2K08,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,A2F03,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,A2F04,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,A2F05,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,A2F10,75,75 ft² - First Floor,1,,203.52,,Leamington Spa.,"11,000.00",21.21,224.73,56.18
+41234,1D01,75,75 ft² - Ground Floor,0,,220,,Leamington Spa.,"11,000.00",21.21,241.21,60.30
+41234,1D06,75,75 ft² - Ground Floor,0,,220,,Leamington Spa.,"11,000.00",21.21,241.21,60.30
+41234,1D09,75,75 ft² - Ground Floor,0,,220,,Leamington Spa.,"11,000.00",21.21,241.21,60.30
+41234,1J01,75,75 ft² - Ground Floor,0,,220,,Leamington Spa.,"11,000.00",21.21,241.21,60.30
+41234,1J05,75,75 ft² - Ground Floor,0,,220,,Leamington Spa.,"11,000.00",21.21,241.21,60.30
+41234,1J06,75,75 ft² - Ground Floor,0,,220,,Leamington Spa.,"11,000.00",21.21,241.21,60.30
+41234,1J07,75,75 ft² - Ground Floor,0,,220,,Leamington Spa.,"11,000.00",21.21,241.21,60.30
+41234,1J08,75,75 ft² - Ground Floor,0,,220,,Leamington Spa.,"11,000.00",21.21,241.21,60.30
+41234,A3D02,75,75 ft² - Second Floor,2,,192.52,,Leamington Spa.,"11,000.00",21.21,213.73,53.43
+41234,A3E12,75,75 ft² - Second Floor,2,,192.52,,Leamington Spa.,"11,000.00",21.21,213.73,53.43
+41234,A3F08,75,75 ft² - Second Floor,2,,192.52,,Leamington Spa.,"11,000.00",21.21,213.73,53.43
+41234,A3Y02,75,75 ft² - Second Floor,2,,192.52,,Leamington Spa.,"11,000.00",21.21,213.73,53.43
+41234,2W05,80,80 ft² - First Floor,1,,200,,Leamington Spa.,"11,000.00",21.21,221.21,55.30
+41234,2W09,90,90 ft² - First Floor,1,,205,,Leamington Spa.,"11,000.00",21.21,226.21,56.55
+41234,CON04,0,Conference Room,0,,0,,Leamington Spa.,"5,000.00",13.29,13.29,3.32
+41234,CON05,0,Conference Room,0,,0,,Leamington Spa.,"5,000.00",13.29,13.29,3.32
+41234,0942,35,Crate Storage,0,,76.8,,Leamington Spa.,"7,000.00",19.50,96.30,24.08
+41234,OFF02,250,Office,0,,1153.84,,Leamington Spa.,"30,000.00",50.14,"1,203.98",301.00
+41234,SHED4,11200,Site Unit,1,,37292.32,,Leamington Spa.,0.00,0.00,"37,292.32","9,323.08"
+45188,3P01,10,10 Sq/Ft - Second Floor,2,,60.48,,Rubery,"5,000.00",13.29,73.77,18.44
+45188,2C05,100,100 Sq/Ft - First Floor,1,,260.02,,Rubery,"15,000.00",28.93,288.95,72.24
+45188,2V06,100,100 Sq/Ft - First Floor,1,,260.02,,Rubery,"15,000.00",28.93,288.95,72.24
+45188,2W03,100,100 Sq/Ft - First Floor,1,,260.02,,Rubery,"15,000.00",28.93,288.95,72.24
+45188,3D11,100,100 Sq/Ft - Second Floor,2,,249.98,,Rubery,"15,000.00",28.93,278.91,69.73
+45188,3D16,100,100 Sq/Ft - Second Floor,2,,249.98,,Rubery,"15,000.00",28.93,278.91,69.73
+45188,3E13,100,100 Sq/Ft - Second Floor,2,,249.98,,Rubery,"15,000.00",28.93,278.91,69.73
+45188,3Q02,100,100 Sq/Ft - Second Floor,2,,249.98,,Rubery,"15,000.00",28.93,278.91,69.73
+45188,3S02,100,100 Sq/Ft - Second Floor,2,,249.98,,Rubery,"15,000.00",28.93,278.91,69.73
+45188,2C06,110,110 Sq/Ft - First Floor,1,,270,,Rubery,"15,000.00",28.93,298.93,74.73
+45188,2W01,110,110 Sq/Ft - First Floor,1,,270,,Rubery,"15,000.00",28.93,298.93,74.73
+45188,1W03,110,110 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,2C07,120,120Sq/Ft- First Floor,1,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,2D07,120,120Sq/Ft- First Floor,1,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,2D08,120,120Sq/Ft- First Floor,1,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,2D09,120,120Sq/Ft- First Floor,1,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,2B01,125,125 Sq/Ft - First Floor,1,,267.5,,Rubery,"15,000.00",28.93,296.43,74.11
+45188,2G03,125,125 Sq/Ft - First Floor,1,,267.5,,Rubery,"15,000.00",28.93,296.43,74.11
+45188,2G04,125,125 Sq/Ft - First Floor,1,,267.5,,Rubery,"15,000.00",28.93,296.43,74.11
+45188,2G05,125,125 Sq/Ft - First Floor,1,,267.5,,Rubery,"15,000.00",28.93,296.43,74.11
+45188,2G06,125,125 Sq/Ft - First Floor,1,,267.5,,Rubery,"15,000.00",28.93,296.43,74.11
+45188,2G07,125,125 Sq/Ft - First Floor,1,,267.5,,Rubery,"15,000.00",28.93,296.43,74.11
+45188,2G08,125,125 Sq/Ft - First Floor,1,,267.5,,Rubery,"15,000.00",28.93,296.43,74.11
+45188,2Z06,125,125 Sq/Ft - First Floor,1,,267.5,,Rubery,"15,000.00",28.93,296.43,74.11
+45188,1B02,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1B03,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1B04,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1B05,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1C04,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1F01,125,125 Sq/Ft - Ground Floor,0,"Stock Room, Test",279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1F04,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1G02,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1G03,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1G04,125,125 Sq/Ft - Ground Floor,0,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,2D05,130,130 Sq/Ft - First Floor,1,,279.98,,Rubery,"15,000.00",28.93,308.91,77.23
+45188,1Y05,135,135 Sq/Ft - Ground Floor,0,"TEST, TEST",300,,Rubery,"15,000.00",28.93,328.93,82.23
+45188,2D10,140,140 Sq/Ft - First Floor,1,,309.98,,Rubery,"21,000.00",35.10,345.08,86.27
+45188,1F02,140,140 Sq/Ft - Ground Floor,0,,325.01,,Rubery,"21,000.00",35.10,360.11,90.03
+45188,2C09,145,145 Sq/Ft- First Floor,1,,320.02,,Rubery,"21,000.00",35.10,355.12,88.78
+45188,2Z04,145,145 Sq/Ft- First Floor,1,,320.02,,Rubery,"21,000.00",35.10,355.12,88.78
+45188,2T06,15,15 Sq/Ft - First Floor,1,,71.47,,Rubery,"5,000.00",13.29,84.76,21.19
+45188,3Z07,15,15 Sq/Ft - Second Floor,2,,66,,Rubery,"5,000.00",13.29,79.29,19.82
+45188,2D03,150,150 Sq/Ft - First Floor,1,,300,,Rubery,"21,000.00",35.10,335.10,83.78
+45188,2F02,150,150 Sq/Ft - First Floor,1,,300,,Rubery,"21,000.00",35.10,335.10,83.78
+45188,2Z08,150,150 Sq/Ft - First Floor,1,,300,,Rubery,"21,000.00",35.10,335.10,83.78
+45188,2Z09,150,150 Sq/Ft - First Floor,1,,300,,Rubery,"21,000.00",35.10,335.10,83.78
+45188,2C08,150,150 Sq/Ft - First Floor,1,,320.02,,Rubery,"21,000.00",35.10,355.12,88.78
+45188,1F03,150,150 Sq/Ft - Ground Floor,0,,330,,Rubery,"21,000.00",35.10,365.10,91.28
+45188,1W01,150,150 Sq/Ft - Ground Floor,0,,330,,Rubery,"21,000.00",35.10,365.10,91.28
+45188,3F02,150,150 Sq/Ft - Second Floor,2,,290.02,,Rubery,"21,000.00",35.10,325.12,81.28
+45188,3F04,150,150 Sq/Ft - Second Floor,2,,290.02,,Rubery,"21,000.00",35.10,325.12,81.28
+45188,3G04,150,150 Sq/Ft - Second Floor,2,,290.02,,Rubery,"21,000.00",35.10,325.12,81.28
+45188,3G08,150,150 Sq/Ft - Second Floor,2,,290.02,,Rubery,"21,000.00",35.10,325.12,81.28
+45188,3P03,150,150 Sq/Ft - Second Floor,2,,290.02,,Rubery,"21,000.00",35.10,325.12,81.28
+45188,2V05,170,170 Sq/Ft - First Floor,1,,367.01,,Rubery,"21,000.00",35.10,402.11,100.53
+45188,2Y04,20,20 Sq/Ft - First Floor,1,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3C12,20,20 Sq/Ft - Second Floor,2,,71.52,,Rubery,"5,000.00",13.29,84.81,21.20
+45188,2Z03,200,200 Sq/Ft - First Floor,1,,399.98,,Rubery,"25,000.00",41.79,441.77,110.44
+45188,1E11,200,200 Sq/Ft - Ground Floor,0,"Fielden, Simon",440.02,,Rubery,"25,000.00",41.79,481.81,120.45
+45188,2A04,25,25 Sq/Ft - First Floor,1,,99.02,,Rubery,"5,000.00",13.29,112.31,28.08
+45188,2A10,25,25 Sq/Ft - First Floor,1,,99.02,,Rubery,"5,000.00",13.29,112.31,28.08
+45188,2A13,25,25 Sq/Ft - First Floor,1,,99.02,,Rubery,"5,000.00",13.29,112.31,28.08
+45188,2V07,25,25 Sq/Ft - First Floor,1,,99.02,,Rubery,"5,000.00",13.29,112.31,28.08
+45188,2X07,25,25 Sq/Ft - First Floor,1,,99.02,,Rubery,"5,000.00",13.29,112.31,28.08
+45188,2X10,25,25 Sq/Ft - First Floor,1,,99.02,,Rubery,"5,000.00",13.29,112.31,28.08
+45188,1E02,25,25 Sq/Ft - Ground Floor,0,,104.98,,Rubery,"5,000.00",13.29,118.27,29.57
+45188,1E03,25,25 Sq/Ft - Ground Floor,0,,104.98,,Rubery,"5,000.00",13.29,118.27,29.57
+45188,1Y01,25,25 Sq/Ft - Ground Floor,0,,115.49,,Rubery,"5,000.00",13.29,128.78,32.20
+45188,1Y04,25,25 Sq/Ft - Ground Floor,0,,115.49,,Rubery,"5,000.00",13.29,128.78,32.20
+45188,3B04,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3B07,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3N04,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3O05,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3P06,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3P07,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3P10,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3P11,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3P12,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q07,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q09,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q10,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q11,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q12,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q13,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q14,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q15,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Q16,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3R05,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3X17,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3X18,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Z02,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Z03,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Z04,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Z05,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,3Z06,25,25 Sq/Ft - Second Floor,2,,76.99,,Rubery,"5,000.00",13.29,90.28,22.57
+45188,2A02,35,35 Sq/Ft - First Floor,1,,126.48,,Rubery,"7,000.00",19.50,145.98,36.50
+45188,2C03,35,35 Sq/Ft - First Floor,1,,126.48,,Rubery,"7,000.00",19.50,145.98,36.50
+45188,2F07,35,35 Sq/Ft - First Floor,1,,126.48,,Rubery,"7,000.00",19.50,145.98,36.50
+45188,2G09,35,35 Sq/Ft - First Floor,1,,126.48,,Rubery,"7,000.00",19.50,145.98,36.50
+45188,2T04,35,35 Sq/Ft - First Floor,1,,126.48,,Rubery,"7,000.00",19.50,145.98,36.50
+45188,1A07,35,35 Sq/Ft - Ground Floor,0,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,1H01,35,35 Sq/Ft - Ground Floor,0,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,1H07,35,35 Sq/Ft - Ground Floor,0,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,1H13,35,35 Sq/Ft - Ground Floor,0,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,1M02,35,35 Sq/Ft - Ground Floor,0,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,1X02,35,35 Sq/Ft - Ground Floor,0,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,1X03,35,35 Sq/Ft - Ground Floor,0,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,3A05,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,3D07,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,3E02,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,3M10,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,3M12,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,3V01,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,3V03,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,3V05,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,3Z01,35,35 Sq/Ft - Second Floor,2,,115.49,,Rubery,"7,000.00",19.50,134.99,33.75
+45188,2V04,4.6,4.5 Sq/Ft - First Floor,1,,32.98,,Rubery,"5,000.00",13.29,46.27,11.57
+45188,3X02,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X03,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X04,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X05,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X07,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X08,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X09,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X10,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X11,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3X12,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y03,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y05,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y06,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y07,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y08,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y09,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y10,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y11,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,3Y12,4.6,4.5 Sq/Ft - Second Floor,2,,27.5,,Rubery,"5,000.00",13.29,40.79,10.20
+45188,2A06,40,40 Sq/Ft - First Floor,1,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,2A07,40,40 Sq/Ft - First Floor,1,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,3A14,40,40 Sq/Ft - Second,2,,126.48,,Rubery,"7,000.00",19.50,145.98,36.50
+45188,3A15,40,40 Sq/Ft - Second,2,,126.48,,Rubery,"7,000.00",19.50,145.98,36.50
+45188,2A03,45,45 Sq/Ft - First Floor,1,,142.99,,Rubery,"7,000.00",19.50,162.49,40.62
+45188,2A09,45,45 Sq/Ft - First Floor,1,,142.99,,Rubery,"7,000.00",19.50,162.49,40.62
+45188,2A12,45,45 Sq/Ft - First Floor,1,,142.99,,Rubery,"7,000.00",19.50,162.49,40.62
+45188,2H02,45,45 Sq/Ft - First Floor,1,,142.99,,Rubery,"7,000.00",19.50,162.49,40.62
+45188,3A08,45,45 Sq/Ft - Second Floor,2,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,3W01,45,45 Sq/Ft - Second Floor,2,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,3W02,45,45 Sq/Ft - Second Floor,2,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,3W03,45,45 Sq/Ft - Second Floor,2,,137.52,,Rubery,"7,000.00",19.50,157.02,39.26
+45188,2A14,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2E04,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2E06,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2E08,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2E09,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2E10,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2E12,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2H04,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2H08,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2H10,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2H12,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2H14,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2T09,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,2X02,50,50 Sq/Ft - First Floor,1,,145.49,,Rubery,"7,000.00",19.50,164.99,41.25
+45188,3A17,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3B05,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3D13,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3D15,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3D18,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3E06,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3H03,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3H06,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3H08,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3H10,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3H14,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3H17,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3R01,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3R02,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3R03,50,50 Sq/Ft - Second Floor,2,"Kimberley, Rob",140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3S04,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3T02,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3T03,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3U01,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3U02,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3U03,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3W04,50,50 Sq/Ft - Second Floor,2,,140.02,,Rubery,"7,000.00",19.50,159.52,39.88
+45188,3A01,60,60 Sq/Ft - Second Floor,2,,159.5,,Rubery,"11,000.00",21.21,180.71,45.18
+45188,2E03,65,65 Sq/Ft - First Floor,1,,181.49,,Rubery,"11,000.00",21.21,202.70,50.68
+45188,2V09,65,65 Sq/Ft - First Floor,1,,181.49,,Rubery,"11,000.00",21.21,202.70,50.68
+45188,1H06,65,65 Sq/Ft - Ground Floor,0,,192.48,,Rubery,"11,000.00",21.21,213.69,53.42
+45188,1H09,65,65 Sq/Ft - Ground Floor,0,,192.48,,Rubery,"11,000.00",21.21,213.69,53.42
+45188,2B07,70,70 Sq/Ft - First Floor,1,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,2U01,70,70 Sq/Ft - First Floor,1,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,2Y02,70,70 Sq/Ft - First Floor,1,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,2Z05,70,70 Sq/Ft - First Floor,1,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,1A03,70,70 Sq/Ft - Ground Floor,0,,198,,Rubery,"11,000.00",21.21,219.21,54.80
+45188,3E15,70,70 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3G12,70,70 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,2A15,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2B02,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2B04,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2B05,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2B06,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2B08,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2F01,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2G01,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2G02,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2H01,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2H05,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2H07,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2H09,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2H11,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2H13,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2H15,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2U05,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2V08,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2V10,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2W04,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2Y01,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,2Y05,75,75 Sq/Ft - First Floor,1,,203.52,,Rubery,"11,000.00",21.21,224.73,56.18
+45188,1C05,75,75 Sq/Ft - Ground Floor,0,,231.02,,Rubery,"11,000.00",21.21,252.23,63.06
+45188,1H02,75,75 Sq/Ft - Ground Floor,0,,231.02,,Rubery,"11,000.00",21.21,252.23,63.06
+45188,1H05,75,75 Sq/Ft - Ground Floor,0,,231.02,,Rubery,"11,000.00",21.21,252.23,63.06
+45188,1H10,75,75 Sq/Ft - Ground Floor,0,,231.02,,Rubery,"11,000.00",21.21,252.23,63.06
+45188,1H11,75,75 Sq/Ft - Ground Floor,0,,231.02,,Rubery,"11,000.00",21.21,252.23,63.06
+45188,1H12,75,75 Sq/Ft - Ground Floor,0,,231.02,,Rubery,"11,000.00",21.21,252.23,63.06
+45188,1X08,75,75 Sq/Ft - Ground Floor,0,,231.02,,Rubery,"11,000.00",21.21,252.23,63.06
+45188,3E01,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3F08,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3G03,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3G06,75,75 Sq/Ft - Second Floor,2,"Thompson, Luke",176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3G07,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3G10,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3G11,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3H01,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3H09,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3H11,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3H13,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3H15,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3H16,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3N07,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3N08,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3O06,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,3O08,75,75 Sq/Ft - Second Floor,2,,176.02,,Rubery,"11,000.00",21.21,197.23,49.31
+45188,DUC02,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,DUC04,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,DUC05,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,DUC09,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,DUC12,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,DUC13,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,DUC14,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,DUC15,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,DUC19,160,DUC,0,,195.02,,Rubery,"21,000.00",35.10,230.12,57.53
+45188,OFFIC2,145,Office Space,1,,390,,Rubery,"21,000.00",35.10,425.10,106.28
+45188,CAR2,65,Parking,0,,99.98,,Rubery,"11,000.00",21.21,121.19,30.30
+45188,CAR4,65,Parking,0,,99.98,,Rubery,"11,000.00",21.21,121.19,30.30
+49989,2Z18,10,10 Sq/Ft- First Floor,1,,55,,Stowmarket,"5,000.00",13.29,68.29,17.07
+49989,2Z21,10,10 Sq/Ft- First Floor,1,,55,,Stowmarket,"5,000.00",13.29,68.29,17.07
+49989,2Z24,10,10 Sq/Ft- First Floor,1,,55,,Stowmarket,"5,000.00",13.29,68.29,17.07
+49989,2Z27,10,10 Sq/Ft- First Floor,1,,55,,Stowmarket,"5,000.00",13.29,68.29,17.07
+49989,2Z30,10,10 Sq/Ft- First Floor,1,,55,,Stowmarket,"5,000.00",13.29,68.29,17.07
+49989,2F02,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2F03,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2F04,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2G04,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2H01,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2H03,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2H04,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2H05,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2I03,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2I04,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2I05,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2W15,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,2Z31,100,100 Sq/Ft First Floor,1,,235,,Stowmarket,"15,000.00",28.93,263.93,65.98
+49989,1D02,100,100 Sq/Ft Ground Floor Premium,0,,275,,Stowmarket,"15,000.00",28.93,303.93,75.98
+49989,1D05,100,100 Sq/Ft Ground Floor Premium,0,,275,,Stowmarket,"15,000.00",28.93,303.93,75.98
+49989,1K06,100,100 Sq/Ft Ground Floor Saver,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1M02,100,100 Sq/Ft Ground Floor Saver,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1P06,100,100 Sq/Ft Ground Floor Saver,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1F01,100,100 Sq/Ft Ground Flr Standard,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1G02,100,100 Sq/Ft Ground Flr Standard,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1G03,100,100 Sq/Ft Ground Flr Standard,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1G04,100,100 Sq/Ft Ground Flr Standard,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1J10,100,100 Sq/Ft Ground Flr Standard,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,2R03,110,110 Sq/Ft First Floor,1,,255.04,,Stowmarket,"15,000.00",28.93,283.97,70.99
+49989,1D06,110,110 Sq/Ft Ground Floor Premium,0,,285.04,,Stowmarket,"15,000.00",28.93,313.97,78.49
+49989,1P04,110,110 Sq/Ft Ground Floor Saver,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1P05,110,110 Sq/Ft Ground Floor Saver,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1P07,110,110 Sq/Ft Ground Floor Saver,0,,265,,Stowmarket,"15,000.00",28.93,293.93,73.48
+49989,1F03,110,110 Sq/Ft Ground Flr Standard,0,,280,,Stowmarket,"15,000.00",28.93,308.93,77.23
+49989,1F04,110,110 Sq/Ft Ground Flr Standard,0,,280,,Stowmarket,"15,000.00",28.93,308.93,77.23
+49989,1G05,110,110 Sq/Ft Ground Flr Standard,0,,280,,Stowmarket,"15,000.00",28.93,308.93,77.23
+49989,2R05,120,120 Sq/Ft First Floor,1,,275,,Stowmarket,"15,000.00",28.93,303.93,75.98
+49989,2R06,120,120 Sq/Ft First Floor,1,,275,,Stowmarket,"15,000.00",28.93,303.93,75.98
+49989,1F05,120,120 Sq/Ft Ground Flr Standard,0,,295,,Stowmarket,"15,000.00",28.93,323.93,80.98
+49989,2E02,125,125 Sq/Ft First Floor,1,,280,,Stowmarket,"15,000.00",28.93,308.93,77.23
+49989,2W12,125,125 Sq/Ft First Floor,1,,280,,Stowmarket,"15,000.00",28.93,308.93,77.23
+49989,2W13,125,125 Sq/Ft First Floor,1,,280,,Stowmarket,"15,000.00",28.93,308.93,77.23
+49989,1W06,125,125 Sq/Ft Ground Floor Saver,0,,300,,Stowmarket,"15,000.00",28.93,328.93,82.23
+49989,2R04,130,130 Sq/Ft First Floor,1,"Sharp, David",290,,Stowmarket,"15,000.00",28.93,318.93,79.73
+49989,1P03,135,135 Sq/Ft Ground Floor Saver,0,,310,,Stowmarket,"15,000.00",28.93,338.93,84.73
+49989,1H01,135,135 Sq/Ft Ground Flr Standard,0,"Hewitt, Tom",330,,Stowmarket,"15,000.00",28.93,358.93,89.73
+49989,2K01,140,140 Sq/Ft First Floor,1,"Trower, Mary",310,,Stowmarket,"21,000.00",35.10,345.10,86.28
+49989,2C05,150,150 Sq/Ft  First Floor,1,,335,,Stowmarket,"21,000.00",35.10,370.10,92.53
+49989,2J01,150,150 Sq/Ft  First Floor,1,,335,,Stowmarket,"21,000.00",35.10,370.10,92.53
+49989,2J02,150,150 Sq/Ft  First Floor,1,,335,,Stowmarket,"21,000.00",35.10,370.10,92.53
+49989,2K02,150,150 Sq/Ft  First Floor,1,,335,,Stowmarket,"21,000.00",35.10,370.10,92.53
+49989,1K04,150,150 Sq/Ft Ground Floor Saver,0,,320,,Stowmarket,"21,000.00",35.10,355.10,88.78
+49989,1L01,150,150 Sq/Ft Ground Floor Saver,0,,320,,Stowmarket,"21,000.00",35.10,355.10,88.78
+49989,1H02,150,150 Sq/Ft Ground Flr Standard,0,,355,,Stowmarket,"21,000.00",35.10,390.10,97.53
+49989,1H03,150,150 Sq/Ft Ground Flr Standard,0,,355,,Stowmarket,"21,000.00",35.10,390.10,97.53
+49989,3V05,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3V14,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3V15,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3V16,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3V19,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y02,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y03,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y08,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y11,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y12,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y16,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y18,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y19,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y20,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,3Y21,16,16 Sq/Ft- Second floor,2,,61.6,,Stowmarket,"5,000.00",13.29,74.89,18.72
+49989,2A06,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2A07,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2C02,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2P10,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2Q10,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2X09,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2X10,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2X11,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2X12,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2X17,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2X18,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2X19,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,2X20,20,20 Sq/Ft First Floor,1,,93.52,,Stowmarket,"5,000.00",13.29,106.81,26.70
+49989,3V12,20,20 Sq/Ft Second Floor,2,,88,,Stowmarket,"5,000.00",13.29,101.29,25.32
+49989,3Y06,20,20 Sq/Ft Second Floor,2,,88,,Stowmarket,"5,000.00",13.29,101.29,25.32
+49989,2G01,200,200 Sq/Ft First Floor,1,,390,,Stowmarket,"25,000.00",41.79,431.79,107.95
+49989,2G03,200,200 Sq/Ft First Floor,1,,390,,Stowmarket,"25,000.00",41.79,431.79,107.95
+49989,2I01,200,200 Sq/Ft First Floor,1,,390,,Stowmarket,"25,000.00",41.79,431.79,107.95
+49989,2W01,200,200 Sq/Ft First Floor,1,,390,,Stowmarket,"25,000.00",41.79,431.79,107.95
+49989,3U03,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U04,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U05,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U06,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U09,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U10,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U11,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U13,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U14,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U15,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z03,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z04,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z05,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z06,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z07,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z10,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z11,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z12,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z13,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3Z15,200,200 Sq/Ft Second Floor Saver,2,,300,,Stowmarket,"25,000.00",41.79,341.79,85.45
+49989,3U08,210,210 Sq/Ft Second Floor Saver,2,,320,,Stowmarket,"25,000.00",41.79,361.79,90.45
+49989,3U12,210,210 Sq/Ft Second Floor Saver,2,,320,,Stowmarket,"25,000.00",41.79,361.79,90.45
+49989,3Z14,210,210 Sq/Ft Second Floor Saver,2,,320,,Stowmarket,"25,000.00",41.79,361.79,90.45
+49989,3A01,225,225 Sq/Ft Second Floor Saver,2,,340,,Stowmarket,"25,000.00",41.79,381.79,95.45
+49989,3Z01,225,225 Sq/Ft Second Floor Saver,2,,340,,Stowmarket,"25,000.00",41.79,381.79,95.45
+49989,3Z08,225,225 Sq/Ft Second Floor Saver,2,,340,,Stowmarket,"25,000.00",41.79,381.79,95.45
+49989,3Z09,225,225 Sq/Ft Second Floor Saver,2,,340,,Stowmarket,"25,000.00",41.79,381.79,95.45
+49989,3Z17,225,225 Sq/Ft Second Floor Saver,2,,340,,Stowmarket,"25,000.00",41.79,381.79,95.45
+49989,3U07,235,235 Sq/Ft Second Floor Saver,2,,350,,Stowmarket,"25,000.00",41.79,391.79,97.95
+49989,2L03,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2L05,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2L07,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2L09,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2M03,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2M05,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2M07,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2M09,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2P02,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2X02,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2X03,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z05,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z08,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z11,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z14,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z16,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z20,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z23,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z26,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,2Z29,25,25 Sq/Ft First Floor,1,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,1Z04,25,25 Sq/Ft Ground Floor Premium,0,,132,,Stowmarket,"5,000.00",13.29,145.29,36.32
+49989,1X12,25,25 Sq/Ft Ground Floor Saver,0,,110,,Stowmarket,"5,000.00",13.29,123.29,30.82
+49989,1X13,25,25 Sq/Ft Ground Floor Saver,0,,110,,Stowmarket,"5,000.00",13.29,123.29,30.82
+49989,1X15,25,25 Sq/Ft Ground Floor Saver,0,,110,,Stowmarket,"5,000.00",13.29,123.29,30.82
+49989,1X16,25,25 Sq/Ft Ground Floor Saver,0,,110,,Stowmarket,"5,000.00",13.29,123.29,30.82
+49989,1X10,25,25 Sq/Ft Ground Floor Standard,0,,121,,Stowmarket,"5,000.00",13.29,134.29,33.57
+49989,3B03,25,25 Sq/Ft Second Floor,2,,99.04,,Stowmarket,"5,000.00",13.29,112.33,28.08
+49989,3Z16,265,265 Sq/Ft Second Floor Saver,2,,370,,Stowmarket,"30,000.00",50.14,420.14,105.04
+49989,3U16,280,280 Sq/Ft Second Floor Saver,2,,390,,Stowmarket,"30,000.00",50.14,440.14,110.04
+49989,2C07,30,30 Sq/Ft First Floor,1,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,2R02,30,30 Sq/Ft First Floor,1,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,2X07,30,30 Sq/Ft First Floor,1,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,2X08,30,30 Sq/Ft First Floor,1,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,2Y01,30,30 Sq/Ft First Floor,1,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,1Z03,30,30 Sq/Ft Ground Floor Premium,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1M06,30,30 Sq/Ft Ground Floor Saver,0,,119.2,,Stowmarket,"7,000.00",19.50,138.70,34.68
+49989,1O06,30,30 Sq/Ft Ground Floor Saver,0,,119.2,,Stowmarket,"7,000.00",19.50,138.70,34.68
+49989,1X04,30,30 Sq/ft Ground Floor Standard,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1X05,30,30 Sq/ft Ground Floor Standard,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1X06,30,30 Sq/ft Ground Floor Standard,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1X07,30,30 Sq/ft Ground Floor Standard,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1X08,30,30 Sq/ft Ground Floor Standard,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1X09,30,30 Sq/ft Ground Floor Standard,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,3D01,30,30 Sq/Ft Second Floor,2,,104.56,,Stowmarket,"7,000.00",19.50,124.06,31.02
+49989,3D02,30,30 Sq/Ft Second Floor,2,,104.56,,Stowmarket,"7,000.00",19.50,124.06,31.02
+49989,3D03,30,30 Sq/Ft Second Floor,2,,104.56,,Stowmarket,"7,000.00",19.50,124.06,31.02
+49989,3D05,30,30 Sq/Ft Second Floor,2,,104.56,,Stowmarket,"7,000.00",19.50,124.06,31.02
+49989,3D06,30,30 Sq/Ft Second Floor,2,,104.56,,Stowmarket,"7,000.00",19.50,124.06,31.02
+49989,2B01,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2C04,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2L01,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2L02,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2M01,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2M02,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2P01,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2P03,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2P04,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2P05,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2P06,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2P07,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2P08,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2P09,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2Q01,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2Q03,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2Q04,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2Q05,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2Q06,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2Q07,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2Q08,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2Q09,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2X06,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2X13,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2X14,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2X15,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2X16,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2X21,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,2X22,35,35 Sq/Ft First Floor,1,,121,,Stowmarket,"7,000.00",19.50,140.50,35.13
+49989,1X03,35,35 Sq/Ft Ground Floor Premium,0,,154,,Stowmarket,"7,000.00",19.50,173.50,43.38
+49989,1Z05,35,35 Sq/Ft Ground Floor Premium,0,,154,,Stowmarket,"7,000.00",19.50,173.50,43.38
+49989,1Z06,35,35 Sq/Ft Ground Floor Premium,0,,154,,Stowmarket,"7,000.00",19.50,173.50,43.38
+49989,1Z12,35,35 Sq/Ft Ground Floor Saver,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1Z13,35,35 Sq/Ft Ground Floor Saver,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1Z14,35,35 Sq/Ft Ground Floor Saver,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1Z15,35,35 Sq/Ft Ground Floor Saver,0,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1J01,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1J02,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1J03,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1J04,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1J05,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1J06,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1J07,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1J08,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,1Z10,35,35 Sq/Ft Ground Floor Standard,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,3C02,35,35 Sq/Ft Second Floor,2,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,3V18,35,35 Sq/Ft Second Floor,2,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,3V20,35,35 Sq/Ft Second Floor,2,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,3V21,35,35 Sq/Ft Second Floor,2,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,3Y10,35,35 Sq/Ft Second Floor,2,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,3Y13,35,35 Sq/Ft Second Floor,2,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,3Y17,35,35 Sq/Ft Second Floor,2,,115.52,,Stowmarket,"7,000.00",19.50,135.02,33.76
+49989,2B03,45,45 Sq/Ft First Floor,1,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,2Z04,45,45 Sq/Ft First Floor,1,,132,,Stowmarket,"7,000.00",19.50,151.50,37.88
+49989,1L05,45,45 Sq/Ft Ground Floor Saver,0,,143,,Stowmarket,"7,000.00",19.50,162.50,40.63
+49989,2C01,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2C06,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2L08,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2L10,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2M04,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2M06,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2M08,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2M10,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2N01,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2N02,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2N03,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2N04,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2N06,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2N07,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2N08,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2N09,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2O01,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2O02,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2O03,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2O04,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2O06,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2O07,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2O08,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2O09,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z01,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z03,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z07,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z13,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z17,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z19,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z22,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z25,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,2Z28,50,50 Sq/Ft First Floor,1,,137.52,,Stowmarket,"7,000.00",19.50,157.02,39.26
+49989,1N05,50,50 Sq/Ft Ground Floor Saver,0,,148.52,,Stowmarket,"7,000.00",19.50,168.02,42.01
+49989,1Y02,50,50 Sq/Ft Ground Floor Saver,0,,148.52,,Stowmarket,"7,000.00",19.50,168.02,42.01
+49989,1Z07,50,50 Sq/Ft Ground Floor Standard,0,,159.52,,Stowmarket,"7,000.00",19.50,179.02,44.76
+49989,1Z08,50,50 Sq/Ft Ground Floor Standard,0,,159.52,,Stowmarket,"7,000.00",19.50,179.02,44.76
+49989,1Z09,50,50 Sq/Ft Ground Floor Standard,0,,159.52,,Stowmarket,"7,000.00",19.50,179.02,44.76
+49989,3W27,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X04,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X11,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X12,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X13,50,50 Sq/Ft Second Floor,2,"Egan, Francesca",126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X18,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X20,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X22,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X24,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X25,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X28,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,3X29,50,50 Sq/Ft Second Floor,2,,126.52,,Stowmarket,"7,000.00",19.50,146.02,36.51
+49989,1N03,75,70 Sq/Ft Ground Floor Saver,0,"Alliott, Chris",209,,Stowmarket,"11,000.00",21.21,230.21,57.55
+49989,2J03,75,75 Sq/Ft First Floor,1,,206.24,,Stowmarket,"11,000.00",21.21,227.45,56.86
+49989,2N05,75,75 Sq/Ft First Floor,1,,206.24,,Stowmarket,"11,000.00",21.21,227.45,56.86
+49989,2O05,75,75 Sq/Ft First Floor,1,,206.24,,Stowmarket,"11,000.00",21.21,227.45,56.86
+49989,2R07,75,75 Sq/Ft First Floor,1,,206.24,,Stowmarket,"11,000.00",21.21,227.45,56.86
+49989,2W08,75,75 Sq/Ft First Floor,1,,206.24,,Stowmarket,"11,000.00",21.21,227.45,56.86
+49989,2W16,75,75 Sq/Ft First Floor,1,,206.24,,Stowmarket,"11,000.00",21.21,227.45,56.86
+49989,1K02,75,75 Sq/Ft Ground Floor Saver,0,,214.52,,Stowmarket,"11,000.00",21.21,235.73,58.93
+49989,1K03,75,75 Sq/Ft Ground Floor Saver,0,,214.52,,Stowmarket,"11,000.00",21.21,235.73,58.93
+49989,1L03,75,75 Sq/Ft Ground Floor Saver,0,,214.52,,Stowmarket,"11,000.00",21.21,235.73,58.93
+49989,1L04,75,75 Sq/Ft Ground Floor Saver,0,,214.52,,Stowmarket,"11,000.00",21.21,235.73,58.93
+49989,1P01,75,75 Sq/Ft Ground Floor Saver,0,,214.52,,Stowmarket,"11,000.00",21.21,235.73,58.93
+49989,1P02,75,75 Sq/Ft Ground Floor Saver,0,,214.52,,Stowmarket,"11,000.00",21.21,235.73,58.93
+49989,1E01,75,75 Sq/Ft Ground Floor Standard,0,,228.24,,Stowmarket,"11,000.00",21.21,249.45,62.36
+49989,1E02,75,75 Sq/Ft Ground Floor Standard,0,,228.24,,Stowmarket,"11,000.00",21.21,249.45,62.36
+49989,1E03,75,75 Sq/Ft Ground Floor Standard,0,,228.24,,Stowmarket,"11,000.00",21.21,249.45,62.36
+49989,1E04,75,75 Sq/Ft Ground Floor Standard,0,,228.24,,Stowmarket,"11,000.00",21.21,249.45,62.36
+49989,1E05,75,75 Sq/Ft Ground Floor Standard,0,,228.24,,Stowmarket,"11,000.00",21.21,249.45,62.36
+49989,3A03,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3W08,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3W14,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3W16,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3W22,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3W25,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3W26,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X05,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X06,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X08,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X15,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X17,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X19,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X21,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X23,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X26,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,3X27,75,75 Sq/Ft Second Floor,2,,187,,Stowmarket,"11,000.00",21.21,208.21,52.05
+49989,2G05,80,80 Sq/Ft First Floor,1,,217.84,,Stowmarket,"11,000.00",21.21,239.05,59.76
+49989,2K03,80,80 Sq/Ft First Floor,1,,217.84,,Stowmarket,"11,000.00",21.21,239.05,59.76
+49989,2W03,80,80 Sq/Ft First Floor,1,,217.84,,Stowmarket,"11,000.00",21.21,239.05,59.76
+49989,2W14,80,80 Sq/Ft First Floor,1,,217.84,,Stowmarket,"11,000.00",21.21,239.05,59.76
+49989,2A05,90,90 Sq/Ft First Floor,1,,220,,Stowmarket,"11,000.00",21.21,241.21,60.30
+49989,1O04,90,90 Sq/Ft Ground Floor Saver,0,,228,,Stowmarket,"11,000.00",21.21,249.21,62.30
+49989,1E06,90,90 Sq/Ft Ground Floor Standard,0,,260,,Stowmarket,"11,000.00",21.21,281.21,70.30
+49989,EXAMPL,0,Parking,0,,0,,Stowmarket,"5,000.00",13.29,13.29,3.32
+49989,SKIP,0,Skip,1,,92.32,,Stowmarket,"5,000.00",13.29,105.61,26.40
+50329,2G03,100,100 Sq/Ft - First Floor,1,"Tomlins, Christine",172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2G05,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2G06,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2G07,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2J08,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2U01,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2U02,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2U03,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2U04,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2V01,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2V02,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2V03,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2V04,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2X03,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,2Y01,100,100 Sq/Ft - First Floor,1,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,1E02,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1E04,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1F02,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1G02,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1L04,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1L05,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1M01,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1M02,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1M04,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1M05,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1W09,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1W10,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1X02,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,1L01,100,100 Sq/Ft - Ground Floor,0,,186,,Bridgwater,"15,000.00",28.93,214.93,53.73
+50329,3H04,100,100 Sq/Ft - Second Floor,2,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,3H09,100,100 Sq/Ft - Second Floor,2,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,3I09,100,100 Sq/Ft - Second Floor,2,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,3N09,100,100 Sq/Ft - Second Floor,2,,172,,Bridgwater,"15,000.00",28.93,200.93,50.23
+50329,4Z01,100,100 Sq/Ft- Third Floor,3,,156,,Bridgwater,"15,000.00",28.93,184.93,46.23
+50329,4Z12,100,100 Sq/Ft- Third Floor,3,,156,,Bridgwater,"15,000.00",28.93,184.93,46.23
+50329,2S04,110,110 Sq/Ft - First Floor,1,,178,,Bridgwater,"15,000.00",28.93,206.93,51.73
+50329,1K03,110,110 Sq/Ft Ground Floor,0,,200,,Bridgwater,"15,000.00",28.93,228.93,57.23
+50329,1K04,110,110 Sq/Ft Ground Floor,0,,200,,Bridgwater,"15,000.00",28.93,228.93,57.23
+50329,1N03,110,110 Sq/Ft Ground Floor,0,,200,,Bridgwater,"15,000.00",28.93,228.93,57.23
+50329,1E03,125,125 Sq/Ft - Ground Floor,0,,220,,Bridgwater,"15,000.00",28.93,248.93,62.23
+50329,1G03,125,125 Sq/Ft - Ground Floor,0,,220,,Bridgwater,"15,000.00",28.93,248.93,62.23
+50329,1W04,125,125 Sq/Ft - Ground Floor,0,,220,,Bridgwater,"15,000.00",28.93,248.93,62.23
+50329,1W05,125,125 Sq/Ft - Ground Floor,0,,220,,Bridgwater,"15,000.00",28.93,248.93,62.23
+50329,1Z17,135,135 Sq/Ft- Ground Floor,0,,238,,Bridgwater,"15,000.00",28.93,266.93,66.73
+50329,3S02,15,15 Sq/Ft - Second Floor,2,,52,,Bridgwater,"5,000.00",13.29,65.29,16.32
+50329,3X07,15,15 Sq/Ft - Second Floor,2,,52,,Bridgwater,"5,000.00",13.29,65.29,16.32
+50329,3X09,15,15 Sq/Ft - Second Floor,2,,52,,Bridgwater,"5,000.00",13.29,65.29,16.32
+50329,3Z06,15,15 Sq/Ft - Second Floor,2,,52,,Bridgwater,"5,000.00",13.29,65.29,16.32
+50329,3Z08,15,15 Sq/Ft - Second Floor,2,,52,,Bridgwater,"5,000.00",13.29,65.29,16.32
+50329,3Z09,15,15 Sq/Ft - Second Floor,2,,52,,Bridgwater,"5,000.00",13.29,65.29,16.32
+50329,2Z23,150,150 Sq/Ft - First Floor,1,,226,,Bridgwater,"21,000.00",35.10,261.10,65.28
+50329,1G04,150,150 Sq/Ft - Ground Floor,0,,242,,Bridgwater,"21,000.00",35.10,277.10,69.28
+50329,1Z11,150,150 Sq/Ft - Ground Floor,0,,242,,Bridgwater,"21,000.00",35.10,277.10,69.28
+50329,1Z02,150,150 Sq/Ft - Ground Floor,0,,242,,Bridgwater,"21,000.00",35.10,277.10,69.28
+50329,1N02,160,160 Sq/Ft- Ground Floor,0,,262,,Bridgwater,"21,000.00",35.10,297.10,74.28
+50329,2I01,20,20 Sq/Ft - First Floor,1,"Petie, Geoffrey",56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2S13,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y04,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y05,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y06,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y07,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y08,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y09,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y10,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y11,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,2Y12,20,20 Sq/Ft - First Floor,1,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3A08,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3F03,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3F05,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3F06,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3F07,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3F09,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3L01,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3L02,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3L03,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3M01,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3S06,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3T10,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3U10,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3Z02,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,3Z24,20,20 Sq/Ft - Second Floor,2,,56,,Bridgwater,"5,000.00",13.29,69.29,17.32
+50329,4F01,20,20 Sq/Ft - Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4Y01,20,20 Sq/Ft - Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,1J01,200,200 Sq/Ft - Ground Floor,0,,344,,Bridgwater,"25,000.00",41.79,385.79,96.45
+50329,1Z01,200,200 Sq/Ft - Ground Floor,0,,344,,Bridgwater,"25,000.00",41.79,385.79,96.45
+50329,1E01,200,200 Sq/Ft - Ground Floor,0,,344,,Bridgwater,"25,000.00",41.79,385.79,96.45
+50329,1F01,200,200 Sq/Ft - Ground Floor,0,,344,,Bridgwater,"25,000.00",41.79,385.79,96.45
+50329,2F07,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2F08,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2F09,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2I02,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2I03,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2I04,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2I05,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2I06,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2V05,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2W09,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2Z09,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,2Z10,25,25 Sq/Ft - First Floor,1,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,1I01,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1I03,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1X06,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1Y07,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1Y08,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1Y09,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1Y10,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1Y11,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1Z06,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,1Z07,25,25 Sq/Ft - Ground Floor,0,,66,,Bridgwater,"5,000.00",13.29,79.29,19.82
+50329,3B08,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3C10,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3D03,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3D04,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3D06,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3D07,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3E01,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3E03,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3F02,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3J04,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3J05,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3J07,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3J09,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3J10,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K01,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K02,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K03,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K04,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K05,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K06,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K07,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K08,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K09,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K10,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K11,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3K12,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3M02,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3S08,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3S09,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3S10,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,3X01,25,25 Sq/Ft - Second Floor,2,,58,,Bridgwater,"5,000.00",13.29,71.29,17.82
+50329,4A05,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4A06,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4A07,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4A08,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4A09,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4A13,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4B05,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4B06,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4B07,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4B10,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4B11,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4B12,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4C07,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4C08,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4C09,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4C10,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4C11,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4C12,25,25 Sq/Ft- Third Floor,3,"Roberts, Ashleigh",54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4J08,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4Y04,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4Y07,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,4Y08,25,25 Sq/Ft- Third Floor,3,,54,,Bridgwater,"5,000.00",13.29,67.29,16.82
+50329,2A02,30,30 Sq/Ft - First Floor,1,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,2H01,30,30 Sq/Ft - First Floor,1,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,2H02,30,30 Sq/Ft - First Floor,1,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,2S06,30,30 Sq/Ft - First Floor,1,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,2S07,30,30 Sq/Ft - First Floor,1,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,2Z04,30,30 Sq/Ft - First Floor,1,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,2Z05,30,30 Sq/Ft - First Floor,1,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,1F04,30,30 Sq/Ft - Ground Floor,0,"Crang, Daniel",76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,1Y06,30,30 Sq/Ft - Ground Floor,0,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3A04,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3A05,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3A06,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3A09,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3F08,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X10,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X11,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X12,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X13,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X14,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X15,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X17,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X18,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3X19,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y03,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y04,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y05,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y06,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y08,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y09,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y10,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y11,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y12,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,3Y13,30,30 Sq/Ft - Second Floor,2,,66,,Bridgwater,"7,000.00",19.50,85.50,21.38
+50329,2C02,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2C06,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2C07,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2H03,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2H04,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2H05,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2H06,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2H07,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2H08,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2H09,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2H10,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2W04,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2Z06,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2Z12,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2Z13,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,2Z14,35,35 Sq/Ft - First Floor,1,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,1B01,35,35 Sq/Ft - Ground Floor,0,,86,,Bridgwater,"7,000.00",19.50,105.50,26.38
+50329,1B03,35,35 Sq/Ft - Ground Floor,0,,86,,Bridgwater,"7,000.00",19.50,105.50,26.38
+50329,1I02,35,35 Sq/Ft - Ground Floor,0,,86,,Bridgwater,"7,000.00",19.50,105.50,26.38
+50329,1I09,35,35 Sq/Ft - Ground Floor,0,,86,,Bridgwater,"7,000.00",19.50,105.50,26.38
+50329,1X05,35,35 Sq/Ft - Ground Floor,0,,86,,Bridgwater,"7,000.00",19.50,105.50,26.38
+50329,1Y04,35,35 Sq/Ft - Ground Floor,0,,86,,Bridgwater,"7,000.00",19.50,105.50,26.38
+50329,1Y05,35,35 Sq/Ft - Ground Floor,0,,86,,Bridgwater,"7,000.00",19.50,105.50,26.38
+50329,3A02,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3A10,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3A11,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3A12,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3C05,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3C06,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3C07,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3C08,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3E06,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3E07,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3E08,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3G05,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3H01,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3J03,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3J06,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3J08,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3N01,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3N02,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3N03,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3N04,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3N05,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3Z15,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,3Z16,35,35 Sq/Ft - Second Floor,2,,76,,Bridgwater,"7,000.00",19.50,95.50,23.88
+50329,4B02,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4B03,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4C03,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4D05,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4D06,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4D07,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4D08,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4D09,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4E05,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4E06,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4E07,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4E08,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4E09,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4F02,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4X02,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4Y05,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,4Y06,35,35 Sq/Ft - Third Floor,3,,68,,Bridgwater,"7,000.00",19.50,87.50,21.88
+50329,2S08,40,40 Sq/Ft - First Floor,1,,80,,Bridgwater,"7,000.00",19.50,99.50,24.88
+50329,2T02,40,40 Sq/Ft - First Floor,1,,80,,Bridgwater,"7,000.00",19.50,99.50,24.88
+50329,2T03,40,40 Sq/Ft - First Floor,1,,80,,Bridgwater,"7,000.00",19.50,99.50,24.88
+50329,2T04,40,40 Sq/Ft - First Floor,1,,80,,Bridgwater,"7,000.00",19.50,99.50,24.88
+50329,4Z04,40,40sq/ft - Third Floor,3,,78,,Bridgwater,"7,000.00",19.50,97.50,24.38
+50329,2S10,45,45 Sq/Ft - First Floor,1,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,2S11,45,45 Sq/Ft - First Floor,1,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,2S12,45,45 Sq/Ft - First Floor,1,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,1J04,45,45 Sq/Ft - Ground Floor,0,,102,,Bridgwater,"7,000.00",19.50,121.50,30.38
+50329,1W01,45,45 Sq/Ft - Ground Floor,0,,102,,Bridgwater,"7,000.00",19.50,121.50,30.38
+50329,1Z04,45,45 Sq/Ft - Ground Floor,0,,102,,Bridgwater,"7,000.00",19.50,121.50,30.38
+50329,1Z13,45,45 Sq/Ft - Ground Floor,0,,102,,Bridgwater,"7,000.00",19.50,121.50,30.38
+50329,3S04,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3S07,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3T02,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3T03,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3T04,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3T05,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3T06,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3T07,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3T08,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3T09,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3U01,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3U02,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3U03,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3U05,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3U06,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3U07,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3U08,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3U09,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3V02,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3V03,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3V04,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3V05,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3V06,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3V07,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3W09,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3W10,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3W11,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3W12,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3W13,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3W14,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3Y02,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3Z04,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3Z05,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3Z10,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3Z11,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3Z12,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3Z13,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,3Z14,45,45 Sq/Ft - Second Floor,2,,92,,Bridgwater,"7,000.00",19.50,111.50,27.88
+50329,2C03,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2C04,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2C05,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2F03,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2F04,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2F05,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2J02,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2J03,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2J04,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2J05,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2S02,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2S05,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2S09,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2W03,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2X04,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2X05,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2X08,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2X09,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2X10,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2Z07,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2Z08,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,2Z11,50,50 Sq/Ft - First Floor,1,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,1D01,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1D02,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1D03,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1H03,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1H06,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1H07,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1I06,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1I07,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1I08,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1X04,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1X07,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1X08,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1Z05,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1Z09,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,1Z12,50,50 Sq/Ft - Ground Floor,0,,116,,Bridgwater,"7,000.00",19.50,135.50,33.88
+50329,3B02,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3B03,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3B04,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3B05,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3B06,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3B07,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3C01,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3C03,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3C09,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3D01,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3D08,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3H02,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3H03,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3I02,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3I03,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3N06,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3N07,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3S11,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,3Z07,50,50 Sq/Ft - Second Floor,2,,108,,Bridgwater,"7,000.00",19.50,127.50,31.88
+50329,4D02,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4E03,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4E04,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4F06,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4F07,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4F08,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4F09,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4F10,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4G03,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4G04,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4G05,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4G06,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4G07,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4I05,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4I06,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4I07,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4I08,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4I09,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4J04,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4J05,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4J06,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4W09,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4Z05,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4Z06,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,4Z07,50,50 Sq/Ft - Third Floor,3,,96,,Bridgwater,"7,000.00",19.50,115.50,28.88
+50329,3I01,60,60 Sq/Ft - Second Floor,2,,132,,Bridgwater,"11,000.00",21.21,153.21,38.30
+50329,2T05,65,65 Sq/Ft First Floor,1,,138,,Bridgwater,"11,000.00",21.21,159.21,39.80
+50329,2T06,65,65 Sq/Ft First Floor,1,,138,,Bridgwater,"11,000.00",21.21,159.21,39.80
+50329,2T07,65,65 Sq/Ft First Floor,1,,138,,Bridgwater,"11,000.00",21.21,159.21,39.80
+50329,2T08,65,65 Sq/Ft First Floor,1,,138,,Bridgwater,"11,000.00",21.21,159.21,39.80
+50329,2W01,70,70 Sq/Ft - First Floor,1,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,2X06,70,70 Sq/Ft - First Floor,1,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,2X07,70,70 Sq/Ft - First Floor,1,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,2Z18,70,70 Sq/Ft - First Floor,1,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,2Z19,70,70 Sq/Ft - First Floor,1,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,2Z20,70,70 Sq/Ft - First Floor,1,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,2Z21,70,70 Sq/Ft - First Floor,1,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,2Z22,70,70 Sq/Ft - First Floor,1,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,1M03,70,70 Sq/Ft - Ground Floor,0,,156,,Bridgwater,"11,000.00",21.21,177.21,44.30
+50329,1Z14,70,70 Sq/Ft - Ground Floor,0,,156,,Bridgwater,"11,000.00",21.21,177.21,44.30
+50329,3H05,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3H06,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3H08,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3I05,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3I06,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3I08,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3N08,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3S12,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3V01,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,3W03,70,70 Sq/Ft - Second Floor,2,,140,,Bridgwater,"11,000.00",21.21,161.21,40.30
+50329,2C01,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2D02,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2D03,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2D04,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2J06,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2W02,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2W05,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2W06,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2W07,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2W08,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2X02,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2Y02,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2Z15,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,2Z16,75,75 Sq/Ft - First Floor,1,,148,,Bridgwater,"11,000.00",21.21,169.21,42.30
+50329,1H01,75,75 Sq/Ft - Ground Floor,0,,158,,Bridgwater,"11,000.00",21.21,179.21,44.80
+50329,1H04,75,75 Sq/Ft - Ground Floor,0,,158,,Bridgwater,"11,000.00",21.21,179.21,44.80
+50329,1H05,75,75 Sq/Ft - Ground Floor,0,,158,,Bridgwater,"11,000.00",21.21,179.21,44.80
+50329,1W08,75,75 Sq/Ft - Ground Floor,0,,158,,Bridgwater,"11,000.00",21.21,179.21,44.80
+50329,1Y03,75,75 Sq/Ft - Ground Floor,0,,158,,Bridgwater,"11,000.00",21.21,179.21,44.80
+50329,1Z10,75,75 Sq/Ft - Ground Floor,0,,158,,Bridgwater,"11,000.00",21.21,179.21,44.80
+50329,3A13,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3G02,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3G03,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3G04,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3W08,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3Z17,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3Z18,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3Z19,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3Z20,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3Z21,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3Z22,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,3Z23,75,75 Sq/Ft - Second Floor,2,,146,,Bridgwater,"11,000.00",21.21,167.21,41.80
+50329,4W03,75,75 Sq/Ft Third Floor,3,,128,,Bridgwater,"11,000.00",21.21,149.21,37.30
+50329,4W05,75,75 Sq/Ft Third Floor,3,,128,,Bridgwater,"11,000.00",21.21,149.21,37.30
+50329,4W07,75,75 Sq/Ft Third Floor,3,,128,,Bridgwater,"11,000.00",21.21,149.21,37.30
+50329,4W08,75,75 Sq/Ft Third Floor,3,,128,,Bridgwater,"11,000.00",21.21,149.21,37.30
+50329,4Z03,75,75 Sq/Ft Third Floor,3,,128,,Bridgwater,"11,000.00",21.21,149.21,37.30
+50329,4Z08,75,75 Sq/Ft Third Floor,3,,128,,Bridgwater,"11,000.00",21.21,149.21,37.30
+50329,4Z11,75,75 Sq/Ft Third Floor,3,,128,,Bridgwater,"11,000.00",21.21,149.21,37.30
+50329,1N04,80,80 Sq/Ft- Ground Floor,0,,176,,Bridgwater,"11,000.00",21.21,197.21,49.30
+50329,2F01,85,85 Sq/Ft First Floor,1,,158,,Bridgwater,"11,000.00",21.21,179.21,44.80
+50329,2S03,90,90 Sq/Ft - First Floor,1,,164,,Bridgwater,"11,000.00",21.21,185.21,46.30
+50329,3W01,90,90 Sq/Ft - Second Floor,2,,164,,Bridgwater,"11,000.00",21.21,185.21,46.30
+50329,3J02,90,95 Sq/ft Second Floor,2,,168,,Bridgwater,"11,000.00",21.21,189.21,47.30
+50329,OFFIC2,340,Office Space,1,,800,,Bridgwater,"40,000.00",66.86,866.86,216.72
+52764,2E05,100,100 ft² - First Floor,1,"Whittaker, Craig",219.98,,Warwick,"15,000.00",28.93,248.91,62.23
+52764,2E01,110,110 ft² - First Floor,1,,230.02,,Warwick,"15,000.00",28.93,258.95,64.74
+52764,2A04,120,120 ft² - First Floor,1,,235.01,,Warwick,"15,000.00",28.93,263.94,65.99
+52764,2A08,120,120 ft² - First Floor,1,,235.01,,Warwick,"15,000.00",28.93,263.94,65.99
+52764,2E04,120,120 ft² - First Floor,1,,235.01,,Warwick,"15,000.00",28.93,263.94,65.99
+52764,1B04,120,120 ft² - Ground Floor,0,,240,,Warwick,"15,000.00",28.93,268.93,67.23
+52764,1B05,120,120 ft² - Ground Floor,0,,240,,Warwick,"15,000.00",28.93,268.93,67.23
+52764,1B07,120,120 ft² - Ground Floor,0,,240,,Warwick,"15,000.00",28.93,268.93,67.23
+52764,1B08,120,120 ft² - Ground Floor,0,,240,,Warwick,"15,000.00",28.93,268.93,67.23
+52764,1C06,120,120 ft² - Ground Floor,0,"Gelder, Heather",240,,Warwick,"15,000.00",28.93,268.93,67.23
+52764,1D01,120,120 ft² - Ground Floor,0,,240,,Warwick,"15,000.00",28.93,268.93,67.23
+52764,1C07,125,125 ft² - Ground Floor,0,,249.98,,Warwick,"15,000.00",28.93,278.91,69.73
+52764,2A06,130,130 ft² - First Floor,1,,249.98,,Warwick,"15,000.00",28.93,278.91,69.73
+52764,2A07,130,130 ft² - First Floor,1,,249.98,,Warwick,"15,000.00",28.93,278.91,69.73
+52764,2W02,130,130 ft² - First Floor,1,,249.98,,Warwick,"15,000.00",28.93,278.91,69.73
+52764,2W03,130,130 ft² - First Floor,1,,249.98,,Warwick,"15,000.00",28.93,278.91,69.73
+52764,1A09,130,130 ft² - Ground Floor,0,,260.02,,Warwick,"15,000.00",28.93,288.95,72.24
+52764,1V03,130,130 ft² - Ground Floor,0,,260.02,,Warwick,"15,000.00",28.93,288.95,72.24
+52764,2W01,135,135 ft² - First Floor,1,,260.02,,Warwick,"15,000.00",28.93,288.95,72.24
+52764,1A08,135,135 ft² - Ground Floor,0,,267.5,,Warwick,"15,000.00",28.93,296.43,74.11
+52764,2V05,140,140 ft² - First Floor,1,,265.01,,Warwick,"21,000.00",35.10,300.11,75.03
+52764,1D05,140,140 ft² - Ground Floor,0,"Hart, Emma",270,,Warwick,"21,000.00",35.10,305.10,76.28
+52764,1D06,140,140 ft² - Ground Floor,0,,270,,Warwick,"21,000.00",35.10,305.10,76.28
+52764,1D09,140,140 ft² - Ground Floor,0,"Fayerman, Elaine",270,,Warwick,"21,000.00",35.10,305.10,76.28
+52764,1V01,140,140 ft² - Ground Floor,0,,270,,Warwick,"21,000.00",35.10,305.10,76.28
+52764,1B01,145,145 ft² - Ground Floor,0,,284.98,,Warwick,"21,000.00",35.10,320.08,80.02
+52764,1B06,145,145 ft² - Ground Floor,0,,284.98,,Warwick,"21,000.00",35.10,320.08,80.02
+52764,1C05,145,145 ft² - Ground Floor,0,,284.98,,Warwick,"21,000.00",35.10,320.08,80.02
+52764,1D10,145,145 ft² - Ground Floor,0,,284.98,,Warwick,"21,000.00",35.10,320.08,80.02
+52764,1D12,145,145 ft² - Ground Floor,0,,284.98,,Warwick,"21,000.00",35.10,320.08,80.02
+52764,1G01,15,15 ft² - Ground Floor,0,,55.01,,Warwick,"5,000.00",13.29,68.30,17.08
+52764,3J01,15,15 ft² - Second Floor,2,,45.02,,Warwick,"5,000.00",13.29,58.31,14.58
+52764,3J02,15,15 ft² - Second Floor,2,,45.02,,Warwick,"5,000.00",13.29,58.31,14.58
+52764,3J03,15,15 ft² - Second Floor,2,,45.02,,Warwick,"5,000.00",13.29,58.31,14.58
+52764,1D08,150,150 ft² - Ground Floor,0,,295.01,,Warwick,"21,000.00",35.10,330.11,82.53
+52764,1V02,150,150 ft² - Ground Floor,0,,295.01,,Warwick,"21,000.00",35.10,330.11,82.53
+52764,2A05,160,160 ft² - First Floor,1,,284.98,,Warwick,"21,000.00",35.10,320.08,80.02
+52764,2H01,160,160 ft² - First Floor,1,,284.98,,Warwick,"21,000.00",35.10,320.08,80.02
+52764,1B03,170,170 ft² - Ground Floor,0,"Styles, Andrew",309.98,,Warwick,"21,000.00",35.10,345.08,86.27
+52764,1C02,170,170 ft² - Ground Floor,0,,309.98,,Warwick,"21,000.00",35.10,345.08,86.27
+52764,2U01,20,20 ft² - First Floor,1,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,2X08,20,20 ft² - First Floor,1,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,2Z07,20,20 ft² - First Floor,1,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,1Z06,20,20 ft² - Ground Floor,0,,72,,Warwick,"5,000.00",13.29,85.29,21.32
+52764,3V02,20,20 ft² - Second Floor,2,,55.01,,Warwick,"5,000.00",13.29,68.30,17.08
+52764,3Y04,20,20 ft² - Second Floor,2,,55.01,,Warwick,"5,000.00",13.29,68.30,17.08
+52764,1W04,200,200 ft² - Ground Floor,0,"Bould, Penelope",339.98,,Warwick,"25,000.00",41.79,381.77,95.44
+52764,2A03,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2B09,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2B10,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2B11,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2G03,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2W04,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2X03,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2X04,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2X05,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2X06,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2Y01,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2Z02,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2Z03,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2Z04,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2Z05,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,2Z06,25,25 ft² - First Floor,1,,76.99,,Warwick,"5,000.00",13.29,90.28,22.57
+52764,1D02,25,25 ft² - Ground Floor,0,,85.01,,Warwick,"5,000.00",13.29,98.30,24.58
+52764,1D13,25,25 ft² - Ground Floor,0,,85.01,,Warwick,"5,000.00",13.29,98.30,24.58
+52764,1E02,25,25 ft² - Ground Floor,0,,85.01,,Warwick,"5,000.00",13.29,98.30,24.58
+52764,3B06,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B07,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B08,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B10,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B11,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B12,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B13,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B14,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B15,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B16,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B17,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B18,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B19,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B21,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B23,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B24,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B25,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B26,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B27,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3B28,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C05,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C06,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C07,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C08,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C09,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C10,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C11,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C12,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C14,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C15,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C17,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C18,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C19,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C20,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C21,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C22,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C23,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C24,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C25,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C26,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3C27,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F09,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F10,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F11,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F12,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F14,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F15,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F16,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F17,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F18,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F19,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F20,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F21,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F22,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F23,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3F24,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,3X06,25,25 ft² - Second Floor,2,,66,,Warwick,"5,000.00",13.29,79.29,19.82
+52764,1W06,280,280 ft² - Ground Floor,0,,429.98,,Warwick,"30,000.00",50.14,480.12,120.03
+52764,1B10,30,30 ft² - Ground Floor,0,,102,,Warwick,"7,000.00",19.50,121.50,30.38
+52764,1Z02,30,30 ft² - Ground Floor,0,,102,,Warwick,"7,000.00",19.50,121.50,30.38
+52764,WARE4,32,30 ft² - Ground Floor,1,,38.4,,Warwick,"7,000.00",19.50,57.90,14.48
+52764,3F26,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3V03,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3V04,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3V05,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3V06,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3V07,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3W03,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3W04,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3W05,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3W06,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3W07,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3X01,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3X02,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3X09,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,3X10,30,30 ft² - Second Floor,2,,82.99,,Warwick,"7,000.00",19.50,102.49,25.62
+52764,2F11,30,30 ft² First Floor,1,,93.98,,Warwick,"7,000.00",19.50,113.48,28.37
+52764,2U02,30,30 ft² First Floor,1,,93.98,,Warwick,"7,000.00",19.50,113.48,28.37
+52764,2V04,30,35 ft² - First Floor,1,,102,,Warwick,"7,000.00",19.50,121.50,30.38
+52764,2W07,30,35 ft² - First Floor,1,,102,,Warwick,"7,000.00",19.50,121.50,30.38
+52764,2X01,30,35 ft² - First Floor,1,,102,,Warwick,"7,000.00",19.50,121.50,30.38
+52764,2X02,30,35 ft² - First Floor,1,,102,,Warwick,"7,000.00",19.50,121.50,30.38
+52764,1A03,35,35 ft² - Ground Floor,0,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,1Y01,35,35 ft² - Ground Floor,0,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,1Z04,35,35 ft² - Ground Floor,0,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,1Z05,35,35 ft² - Ground Floor,0,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3D07,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D08,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D09,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D10,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D11,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D12,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D13,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D14,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D15,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D16,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D17,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D18,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3D19,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E05,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E06,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E07,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E08,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E09,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E10,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E12,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E13,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E14,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E15,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E16,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E17,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E18,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3E19,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3V10,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3V11,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3W10,35,35 ft² - Second Floor,2,,91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,3X03,35,35 ft² - Second Floor,2,"Wilson, Kathryn",91.01,,Warwick,"7,000.00",19.50,110.51,27.63
+52764,2C08,45,45 ft² - First Floor,1,,127.01,,Warwick,"7,000.00",19.50,146.51,36.63
+52764,2F04,45,45 ft² - First Floor,1,,127.01,,Warwick,"7,000.00",19.50,146.51,36.63
+52764,2F05,45,45 ft² - First Floor,1,,127.01,,Warwick,"7,000.00",19.50,146.51,36.63
+52764,2F06,45,45 ft² - First Floor,1,,127.01,,Warwick,"7,000.00",19.50,146.51,36.63
+52764,2F07,45,45 ft² - First Floor,1,,127.01,,Warwick,"7,000.00",19.50,146.51,36.63
+52764,2F08,45,45 ft² - First Floor,1,,127.01,,Warwick,"7,000.00",19.50,146.51,36.63
+52764,2F09,45,45 ft² - First Floor,1,,127.01,,Warwick,"7,000.00",19.50,146.51,36.63
+52764,2F10,45,45 ft² - First Floor,1,,127.01,,Warwick,"7,000.00",19.50,146.51,36.63
+52764,2B01,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2B02,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2B03,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2B04,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2B06,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2B07,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2B08,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2C11,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2F03,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2V01,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2W05,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2X07,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2X10,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2Y02,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,2Z08,50,50 ft² -  First Floor,1,,128.02,,Warwick,"7,000.00",19.50,147.52,36.88
+52764,1W02,50,50 ft² - Ground Floor,0,,148.99,,Warwick,"7,000.00",19.50,168.49,42.12
+52764,1Z07,50,50 ft² - Ground Floor,0,,148.99,,Warwick,"7,000.00",19.50,168.49,42.12
+52764,3A03,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A10,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A12,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A13,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A14,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A15,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A17,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A18,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A19,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A22,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A23,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A25,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3A26,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3T06,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3Z01,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3Z02,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3Z03,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3Z04,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3Z05,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3Z06,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,3Z07,50,50 ft² - Second Floor,2,,110.02,,Warwick,"7,000.00",19.50,129.52,32.38
+52764,2Z01,50,50 ft² - Second Floor,1,,554.69,,Warwick,"7,000.00",19.50,574.19,143.55
+52764,2C02,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2C14,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2D01,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2D02,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2D03,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2D04,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2D05,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2D06,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2D07,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2V03,70,70 ft² - First Floor,1,,168.48,,Warwick,"11,000.00",21.21,189.69,47.42
+52764,2C04,75,75 ft² - First Floor,1,,180,,Warwick,"11,000.00",21.21,201.21,50.30
+52764,2F01,80,80 ft² - First Floor,1,,189.98,,Warwick,"11,000.00",21.21,211.19,52.80
+52764,OFFCE2,0,Office,1,,0,,Warwick,"5,000.00",13.29,13.29,3.32
+52764,OFFCE3,0,Office,1,,0,,Warwick,"5,000.00",13.29,13.29,3.32
+52764,OFFCE4,0,Office,1,,0,,Warwick,"5,000.00",13.29,13.29,3.32
+52764,OFFCE5,0,Office,1,,0,,Warwick,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
+,,,,,,,,,"5,000.00",13.29,13.29,3.32
